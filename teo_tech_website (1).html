@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TEO TECH – Your Smart Digital Assistant. Teknolojia, huduma za kidijitali na msaada wa TEHAMA.">
+  <title>TEO TECH – Your Smart Digital Assistant</title>
+  <style>
+    :root { --navy:#071b35; --blue:#1267d6; --cyan:#19b6c9; --ink:#17243a; --muted:#64748b; --light:#f3f7fc; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
+    header { background:linear-gradient(125deg,var(--navy),#103f78 65%,#087f9b); color:white; padding:22px 7%; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .brand { font-weight:800; font-size:1.35rem; letter-spacing:1px; }
+    .brand span { color:#61e0e5; }
+    nav a { color:white; text-decoration:none; margin-left:16px; font-size:.95rem; }
+    .hero { max-width:900px; margin:auto; padding:76px 0 86px; text-align:center; }
+    .tag { display:inline-block; border:1px solid #8bdce6; color:#c7fbff; padding:6px 13px; border-radius:30px; font-size:.85rem; }
+    h1 { font-size:clamp(2.2rem,7vw,4.3rem); line-height:1.08; margin:20px 0 12px; }
+    .hero p { color:#e1edf8; font-size:1.12rem; max-width:650px; margin:0 auto 28px; }
+    .btn { display:inline-block; background:#20c875; color:#062b25; padding:12px 21px; border-radius:9px; text-decoration:none; font-weight:700; }
+    main { padding:55px 7%; }
+    .section { max-width:1050px; margin:auto; }
+    h2 { color:var(--navy); font-size:2rem; margin:0 0 10px; }
+    .intro { color:var(--muted); margin:0 0 28px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+    .card { background:var(--light); border:1px solid #e1eaf5; border-radius:15px; padding:22px; }
+    .card .icon { font-size:1.8rem; }
+    .card h3 { margin:8px 0 5px; color:var(--navy); }
+    .card p { margin:0; color:var(--muted); }
+    .about { background:#f7fafc; }
+    .contact { text-align:center; background:var(--navy); color:white; }
+    .contact h2 { color:white; }
+    .contact p { color:#d8e5f3; }
+    footer { background:#041225; color:#b9c8d9; text-align:center; padding:18px; font-size:.9rem; }
+    @media(max-width:600px) { nav { align-items:flex-start; } nav a { margin:0 12px 0 0; } .hero { padding:55px 0 65px; } }
+  </style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="brand">TEO <span>TECH</span></div>
+    <div><a href="#huduma">Huduma</a><a href="#kuhusu">Kuhusu</a><a href="#mawasiliano">Mawasiliano</a></div>
+  </nav>
+  <section class="hero">
+    <span class="tag">Teknolojia • Ubunifu • Suluhisho</span>
+    <h1>TEO TECH</h1>
+    <p><strong>Your Smart Digital Assistant</strong><br>Karibu kwenye TEO TECH — sehemu ya kupata taarifa, msaada na suluhisho za kidijitali.</p>
+    <a class="btn" href="#mawasiliano">Wasiliana nasi</a>
+  </section>
+</header>
+<main id="huduma">
+  <section class="section">
+    <h2>Huduma Zetu</h2>
+    <p class="intro">Tunaendelea kujenga huduma za kidijitali zinazorahisisha kazi na maisha ya kila siku.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">💻</div><h3>Huduma za TEHAMA</h3><p>Msaada wa matumizi ya kompyuta, simu na teknolojia.</p></article>
+      <article class="card"><div class="icon">🌐</div><h3>Website na Mifumo</h3><p>Utengenezaji wa tovuti na mifumo ya kidijitali.</p></article>
+      <article class="card"><div class="icon">📚</div><h3>Msaada wa Elimu</h3><p>Maudhui ya kujifunzia na msaada wa masomo.</p></article>
+      <article class="card"><div class="icon">🤖</div><h3>AI na Automation</h3><p>Ufumbuzi wa akili bandia na kurahisisha shughuli za kidijitali.</p></article>
+    </div>
+  </section>
+</main>
+<main id="kuhusu" class="about">
+  <section class="section">
+    <h2>Kuhusu TEO TECH</h2>
+    <p class="intro">TEO TECH inalenga kutumia teknolojia na ubunifu kutoa msaada na suluhisho rahisi za kidijitali. Tupo hapa kukusaidia kujifunza, kuwasiliana na kutumia teknolojia kwa ufanisi.</p>
+  </section>
+</main>
+<main id="mawasiliano" class="contact">
+  <section class="section">
+    <h2>Wasiliana nasi</h2>
+    <p>Karibu kuwasiliana na TEO TECH kwa maelezo zaidi.</p>
+    <p>WhatsApp: Namba ya mawasiliano itaongezwa hapa.</p>
+  </section>
+</main>
+<footer>© 2026 TEO TECH. Haki zote zimehifadhiwa.</footer>
+</body>
+</html>
