@@ -1,13 +1,12 @@
-
 {
-  "name": "teo-tech-bot",
+  "name": "teo-whatsapp-bot",
   "version": "1.0.0",
-  "description": "TEO TECH WhatsApp AI Bot",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
-    "express": "^4.21.2"
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
   }
 }
