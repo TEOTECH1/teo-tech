@@ -1,3 +1,4 @@
+
 {
   "name": "teo-tech-bot",
   "version": "1.0.0",
@@ -8,6 +9,7 @@
   },
   "dependencies": {
     "express": "^4.21.2",
-    "openai": "^4.80.1"
+    "openai": "^4.80.1",
+    "axios": "^1.7.9"
   }
 }
